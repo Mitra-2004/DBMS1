@@ -1,0 +1,8 @@
+# Database management systems lab notes
+
+- [Viva and practical reference](viva): relational terminology, SQL commands, transactions, joins, indexing and MongoDB examples.
+- [PL/SQL experiment notes](exp): Oracle procedural SQL concepts and annotated examples.
+
+These files are study notes, not complete executable migration scripts. Use Oracle SQL Developer or SQL*Plus for PL/SQL, a MySQL client for MySQL examples, and mongosh for MongoDB commands. Syntax and transaction semantics differ between engines.
+
+Practice in a disposable database with synthetic records. Review UPDATE and DELETE predicates before executing them, and do not run DROP against a database containing important data. Oracle DDL can implicitly commit transactions; do not assume a rollback will undo schema changes.
