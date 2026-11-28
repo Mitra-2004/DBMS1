@@ -24,7 +24,7 @@ Create, Read, Update, Delete.
 12. Primary Key
 Uniquely identifies each record in a table.
 13. Foreign Key
-Connects two tables using primary key reference.
+A column or set of columns referencing a candidate key (typically a primary key) in the same or another table.
 14. Super Key
 Uniquely identifies records.
 15. Candidate Key
@@ -40,15 +40,15 @@ Returns all rows from left table and matching rows from right table.
 20. RIGHT JOIN
 Returns all rows from right table and matching rows from left table.
 21. FULL JOIN
-Returns all rows from both tables.
+Returns matching rows plus unmatched rows from both tables, with NULLs for missing columns.
 22. Normalization
 Organizing data to reduce redundancy.
 23. 1NF
 All attributes contain atomic values.
 24. 2NF
-No partial dependency.
+In 1NF, every non-prime attribute is fully dependent on every candidate key.
 25. 3NF
-No transitive dependency.
+For every nontrivial functional dependency X → A, X is a superkey or A is a prime attribute.
 26. View
 A virtual table created from SQL query.
 27. Transaction
@@ -68,7 +68,7 @@ BEFORE Trigger and AFTER Trigger.
 34. OLD vs NEW
 OLD = previous value, NEW = updated value.
 35. Stored Procedure
-Precompiled SQL code stored in database.
+A named stored routine that can contain SQL and procedural statements; compilation behavior depends on the database engine.
 36. Function
 Stored program returning value.
 37. Procedure vs Function
@@ -97,12 +97,12 @@ Select SELECT * FROM student;
 Update UPDATE student SET marks=90 WHERE id=1;
 Delete DELETE FROM student WHERE id=1;
 Drop DROP TABLE student;
-Create Index CREATE INDEX idx_name ON students(name);
+Create Index CREATE INDEX idx_name ON student(name);
 MongoDB insertOne db.users.insertOne({name:'Ved'})
 MongoDB insertMany db.users.insertMany([{name:'Ved'}])
 MongoDB find db.users.find()
 Platforms to Run Codes
 Technology Where to Run
-MySQL Terminal / MySQL Shell
+MySQL command-line client / MySQL Shell in SQL mode
 MongoDB mongosh
 PL/SQL Oracle SQL Developer
