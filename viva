@@ -91,8 +91,8 @@ DBMS stores data generally; RDBMS stores relational tabular data.
 Collection of related records stored together.
 Important Syntax Examples
 Operation Syntax
-Create Table CREATE TABLE student(id INT, name VARCHAR(20));
-Insert INSERT INTO student VALUES(1,'Ved');
+Create Table CREATE TABLE student(id INT PRIMARY KEY, name VARCHAR(20), marks INT);
+Insert INSERT INTO student(id, name, marks) VALUES(1,'Ved',80);
 Select SELECT * FROM student;
 Update UPDATE student SET marks=90 WHERE id=1;
 Delete DELETE FROM student WHERE id=1;
