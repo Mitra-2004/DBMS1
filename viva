@@ -66,7 +66,7 @@ Automatically executes on INSERT/UPDATE/DELETE.
 33. Types of Trigger
 BEFORE Trigger and AFTER Trigger.
 34. OLD vs NEW
-OLD = previous value, NEW = updated value.
+In row-level triggers, OLD denotes the prior row and NEW the resulting row. INSERT has no prior row and DELETE has no resulting row; in Oracle use :OLD and :NEW in the trigger body.
 35. Stored Procedure
 A named stored routine that can contain SQL and procedural statements; compilation behavior depends on the database engine.
 36. Function
@@ -80,7 +80,7 @@ Combines multiple values into one result.
 40. Aggregation Functions
 COUNT, SUM, AVG, MAX, MIN.
 41. Indexing
-Improves searching speed.
+Can accelerate selective queries, but requires storage and adds maintenance overhead to writes; the optimizer may prefer a table scan.
 42. Aggregation vs Indexing
 Aggregation summarizes data; indexing speeds searching.
 43. insertOne vs insertMany
