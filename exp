@@ -126,7 +126,7 @@ END;
 Ends procedure.
 
 /
-execute PL/SQL block
+SQL*Plus or SQL Developer script-mode command that submits the completed PL/SQL block; it is not PL/SQL syntax.
 TO RUN PROCEDURE
 EXEC calc_commission;
 🔵 FUNCTION PROGRAM
@@ -196,7 +196,7 @@ Custom error.
 ACCEPT INPUT
 v_emp_id := &emp_id;
 &emp_id
-accept user input
+client-side substitution variable expanded before execution, not a PL/SQL input operation.
 SELECT INTO
 SELECT salary, DoJ INTO v_salary, v_doj
 
@@ -309,7 +309,7 @@ remove index
 ⭐ MOST IMPORTANT VIVA DEFINITIONS
 Procedure
 
-Procedure is a reusable PL/SQL block that performs task but does not return value.
+Procedure is a reusable PL/SQL block that performs a task and may return data through OUT or IN OUT parameters, rather than a function return value.
 
 Function
 
