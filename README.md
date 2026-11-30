@@ -6,3 +6,8 @@
 These files are study notes, not complete executable migration scripts. Use Oracle SQL Developer or SQL*Plus for PL/SQL, a MySQL client for MySQL examples, and mongosh for MongoDB commands. Syntax and transaction semantics differ between engines.
 
 Practice in a disposable database with synthetic records. Review UPDATE and DELETE predicates before executing them, and do not run DROP against a database containing important data. Oracle DDL can implicitly commit transactions; do not assume a rollback will undo schema changes.
+
+## SQL practice exercises
+
+- [Transaction rollback](docs/transaction-practice.sql): compare balances before and after rollback.
+- [Outer joins and NULL](docs/join-null-practice.sql): preserve customers without orders.
