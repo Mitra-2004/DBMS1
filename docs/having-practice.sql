@@ -11,4 +11,11 @@ FROM lab_having_sales
 WHERE amount >= 10
 GROUP BY region
 HAVING SUM(amount) >= 100;
+-- Contrast with counting qualifying rows rather than summing amounts.
+-- Expected: North, 2. South has only one qualifying row.
+SELECT region, COUNT(*) AS qualifying_rows
+FROM lab_having_sales
+WHERE amount >= 10
+GROUP BY region
+HAVING COUNT(*) >= 2;
 DROP TABLE lab_having_sales;
