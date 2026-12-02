@@ -1,0 +1,6 @@
+-- MySQL 8+; synthetic standalone data.
+WITH marks AS (SELECT 'A' AS student, 90 AS score UNION ALL SELECT 'B', 90 UNION ALL SELECT 'C', 80)
+SELECT student, score, RANK() OVER (ORDER BY score DESC) AS competition_rank,
+ DENSE_RANK() OVER (ORDER BY score DESC) AS dense_rank
+FROM marks ORDER BY score DESC, student;
+-- Expected ranks: 1, 1, 3; dense ranks: 1, 1, 2.
