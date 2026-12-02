@@ -11,3 +11,5 @@ Practice in a disposable database with synthetic records. Review UPDATE and DELE
 
 - [Transaction rollback](docs/transaction-practice.sql): compare balances before and after rollback.
 - [Outer joins and NULL](docs/join-null-practice.sql): preserve customers without orders.
+
+- [Aggregate NULL handling](docs/aggregate-null-practice.sql): compare row counts, known-value counts, and aggregate results for missing scores.
