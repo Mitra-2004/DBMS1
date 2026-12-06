@@ -14,3 +14,5 @@ Practice in a disposable database with synthetic records. Review UPDATE and DELE
 
 - [Aggregate NULL handling](docs/aggregate-null-practice.sql): compare row counts, known-value counts, and aggregate results for missing scores.
 - [WHERE versus HAVING](docs/having-practice.sql): filter individual sales before grouping and filter regional totals after grouping.
+
+- [Distinct counts](docs/count-distinct-practice.sql): distinguish total rows, non-null IDs and unique known IDs.
