@@ -16,3 +16,5 @@ Practice in a disposable database with synthetic records. Review UPDATE and DELE
 - [WHERE versus HAVING](docs/having-practice.sql): filter individual sales before grouping and filter regional totals after grouping.
 
 - [Distinct counts](docs/count-distinct-practice.sql): distinguish total rows, non-null IDs and unique known IDs.
+
+- [NULL-safe anti-joins](docs/anti-join-practice.sql): compare `NOT EXISTS` with `NOT IN` when orders contain missing customer IDs.
