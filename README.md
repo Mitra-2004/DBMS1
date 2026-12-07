@@ -18,3 +18,5 @@ Practice in a disposable database with synthetic records. Review UPDATE and DELE
 - [Distinct counts](docs/count-distinct-practice.sql): distinguish total rows, non-null IDs and unique known IDs.
 
 - [NULL-safe anti-joins](docs/anti-join-practice.sql): compare `NOT EXISTS` with `NOT IN` when orders contain missing customer IDs.
+
+- [Window ranking and ties](docs/window-ranking-practice.sql): compare competition ranks, dense ranks and deterministic row numbering in MySQL 8+.
