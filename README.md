@@ -20,3 +20,7 @@ Practice in a disposable database with synthetic records. Review UPDATE and DELE
 - [NULL-safe anti-joins](docs/anti-join-practice.sql): compare `NOT EXISTS` with `NOT IN` when orders contain missing customer IDs.
 
 - [Window ranking and ties](docs/window-ranking-practice.sql): compare competition ranks, dense ranks and deterministic row numbering in MySQL 8+.
+
+## Reproducible SQL results
+
+Use an explicit `ORDER BY` when comparing exercise output with expected rows. Without it, row order is not guaranteed. For ranking exercises, keep the ranking expression separate from the final display order so that a tie-breaker does not accidentally remove ties.
