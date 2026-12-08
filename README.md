@@ -24,3 +24,7 @@ Practice in a disposable database with synthetic records. Review UPDATE and DELE
 ## Reproducible SQL results
 
 Use an explicit `ORDER BY` when comparing exercise output with expected rows. Without it, row order is not guaranteed. For ranking exercises, keep the ranking expression separate from the final display order so that a tie-breaker does not accidentally remove ties.
+
+## Safe parameter binding
+
+When adapting these examples to application code, bind user-supplied values using the database driver's parameter API rather than concatenating SQL strings. Table names and sort directions usually cannot be bound as values; select those from an explicit allowlist. Use a disposable database to practice.
