@@ -21,6 +21,10 @@ Practice in a disposable database with synthetic records. Review UPDATE and DELE
 
 - [Window ranking and ties](docs/window-ranking-practice.sql): compare competition ranks, dense ranks and deterministic row numbering in MySQL 8+.
 
+- [Running totals](docs/running-total-practice.sql): use ordered window frames with deterministic ties.
+- [Join fan-out](docs/join-fanout-practice.sql): aggregate child records before joining to avoid inflated totals.
+- [Correlated subqueries](docs/correlated-subquery-practice.sql): compare each record with its group's average.
+
 ## Reproducible SQL results
 
 Use an explicit `ORDER BY` when comparing exercise output with expected rows. Without it, row order is not guaranteed. For ranking exercises, keep the ranking expression separate from the final display order so that a tie-breaker does not accidentally remove ties.
